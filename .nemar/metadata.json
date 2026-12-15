@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jamila Akhter": {},
+    "Hammad Nazeer": {},
+    "Noman Naseer": {},
+    "Haroon Khan": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28518803.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001648",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001648",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS Dataset during Hand-gripping Activity",
+  "license": "CC BY 4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "15.99 MB (18 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 20 participants performing a hand-gripping motor task. Data were acquired with a NIRSport2 system using a 20-channel optode configuration and are provided as unfiltered SNIRF files with BIDS metadata. This is a BIDS conversion of the figshare release.",
+  "methods_description": "Recordings were acquired with a NIRSport2 system at 10.1725 Hz using a 20-channel optode configuration during hand-gripping motor activity. Data collection was approved by the institutional review board at Air University, Islamabad, with written consent from each participant.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hand gripping"
+    },
+    {
+      "term": "motor activity"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "3ca543766a4b79495c6b9a712dffb894f7a77e6f18f2ee6f028f6295fa418aef"
+}
