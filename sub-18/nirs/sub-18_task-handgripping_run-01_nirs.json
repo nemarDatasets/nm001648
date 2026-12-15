@@ -1,0 +1,8 @@
+{
+  "TaskName": "handgripping",
+  "SamplingFrequency": 10.175464,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "NIRSRecordingType": "continuous"
+}
