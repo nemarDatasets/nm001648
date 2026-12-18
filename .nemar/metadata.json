@@ -1,12 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS Dataset during Hand-gripping Activity",
+  "description": "A raw fNIRS dataset recorded during hand-gripping motor activity in 20 participants, converted to BIDS from the original Figshare release. Data were acquired with a NIRSport2 system using a 20-channel optode configuration and are provided as unfiltered SNIRF recordings with BIDS metadata.",
+  "methods_description": "Hand-gripping motor activity was recorded with a NIRSport2 fNIRS system at 10.1725 Hz using a 20-channel optode configuration. Unfiltered SNIRF recordings were retained. Data collection was approved by the institutional review board at Air University, Islamabad, with written informed consent from participants.",
+  "license": "CC BY 4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jamila Akhter": {},
     "Hammad Nazeer": {},
     "Noman Naseer": {},
     "Haroon Khan": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "hand grip"
+    },
+    {
+      "term": "motor activity"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28518803.v1",
@@ -24,40 +48,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS Dataset during Hand-gripping Activity",
-  "license": "CC BY 4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "15.99 MB (18 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 20 participants performing a hand-gripping motor task. Data were acquired with a NIRSport2 system using a 20-channel optode configuration and are provided as unfiltered SNIRF files with BIDS metadata. This is a BIDS conversion of the figshare release.",
-  "methods_description": "Recordings were acquired with a NIRSport2 system at 10.1725 Hz using a 20-channel optode configuration during hand-gripping motor activity. Data collection was approved by the institutional review board at Air University, Islamabad, with written consent from each participant.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hand gripping"
-    },
-    {
-      "term": "motor activity"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "3ca543766a4b79495c6b9a712dffb894f7a77e6f18f2ee6f028f6295fa418aef"
+  "source_hash": "2e4075bd9aaf48a82e9e95bd54193deb767c3da6d4c813fa35a8efb157ad31c3"
 }
